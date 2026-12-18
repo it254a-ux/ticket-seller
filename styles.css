@@ -135,7 +135,10 @@ section[id] { scroll-margin-top: 24px; }
   color: #fff;
   text-decoration: none;
 }
-.brand-logo { width: 56px; height: auto; }
+.brand-logo { width: 84px; height: auto; }
+.logo-on-dark { display: none; }
+[data-theme="dark"] .logo-on-light { display: none; }
+[data-theme="dark"] .logo-on-dark { display: block; }
 .brand-name {
   font-family: var(--font-cond);
   font-weight: 700;
@@ -171,7 +174,7 @@ section[id] { scroll-margin-top: 24px; }
 
 @media (max-width: 480px) {
   .brand-name { display: none; }
-  .brand-logo { width: 52px; }
+  .brand-logo { width: 76px; }
   .header-actions { gap: 6px; }
 }
 
