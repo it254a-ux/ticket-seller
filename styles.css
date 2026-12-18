@@ -136,9 +136,6 @@ section[id] { scroll-margin-top: 24px; }
   text-decoration: none;
 }
 .brand-logo { width: 84px; height: auto; }
-.logo-on-dark { display: none; }
-[data-theme="dark"] .logo-on-light { display: none; }
-[data-theme="dark"] .logo-on-dark { display: block; }
 .brand-name {
   font-family: var(--font-cond);
   font-weight: 700;
