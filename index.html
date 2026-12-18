@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Official match tickets at Kakamega Sports City Stadium, Kakamega. Featured: Bayern Munich vs Ajax, Tue 5 January 2027." />
+  <meta name="theme-color" content="#0e0c10" />
+  <title>Match Tickets | Kakamega Sports City</title>
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ======================= HEADER ======================= -->
+  <header class="site-header" id="top">
+    <div class="header-inner container">
+      <a href="#top" class="brand" aria-label="Kakamega Sports City, home">
+        <img src="assets/logo.svg" alt="" class="brand-logo" width="56" height="37" />
+        <span class="brand-name">Kakamega Sports City</span>
+      </a>
+      <div class="header-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch to dark theme">
+          <svg class="icon icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"/></svg>
+          <svg class="icon icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        </button>
+        <a class="btn btn-green btn-header" href="#" data-stub>Tickets
+          <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mobileMenu">
+          <svg class="icon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile menu" hidden>
+      <div class="container mobile-menu-inner">
+        <a href="#stadium" class="mobile-link">Match info <span aria-hidden="true">→</span></a>
+        <a href="#" data-stub class="mobile-link mobile-link-cta">Buy tickets <span aria-hidden="true">→</span></a>
+        <a href="#hospitality" class="mobile-link">Hospitality <span aria-hidden="true">→</span></a>
+        <a href="#getting-there" class="mobile-link">Getting there <span aria-hidden="true">→</span></a>
+        <a href="#questions" class="mobile-link">Questions <span aria-hidden="true">→</span></a>
+        <a href="#" data-stub class="mobile-link">My tickets <span aria-hidden="true">→</span></a>
+        <a href="#" data-stub class="mobile-link">Log in <span aria-hidden="true">→</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ======================= HERO ======================= -->
+    <section class="hero" aria-label="Bayern Munich vs Ajax">
+      <div class="hero-bg" aria-hidden="true">
+        <img src="assets/hero-bg.svg" alt="" />
+      </div>
+      <div class="hero-inner container">
+        <div class="hero-crests">
+          <img src="assets/crest-bayern.svg" alt="Bayern Munich badge" width="92" height="92" />
+          <span class="crest-divider" aria-hidden="true"></span>
+          <img src="assets/crest-ajax.svg" alt="Ajax badge" width="92" height="92" />
+        </div>
+        <h1 id="match-title"><span class="line">Bayern Munich</span><span class="line">vs Ajax</span></h1>
+        <p class="hero-meta">
+          <span class="hero-date">Tue 5 Jan 2027 · Gates open at 11:00</span>
+          <span class="hero-venue">Kakamega Sports City Stadium, Kakamega</span>
+        </p>
+        <div class="hero-actions">
+          <a href="#" data-stub class="btn btn-hero">Buy tickets
+            <svg class="icon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <p class="hero-price">From KSh 2,500 per seat · <a href="#matches">All matches</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= UPCOMING MATCHES ======================= -->
+    <!-- One card per match. To add a match, copy a <a class="match-card"> block and edit it. -->
+    <section class="section section-matches" id="matches" aria-label="Upcoming matches">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">Upcoming matches</h2>
+        </div>
+        <div class="match-grid">
+          <a class="match-card" href="#" data-stub>
+            <div class="match-top">
+              <div class="match-teams"><img src="assets/crest-bayern.svg" alt="" width="44" height="44" /><img src="assets/crest-ajax.svg" alt="" width="44" height="44" /></div>
+              <span class="match-chip">Featured</span>
+            </div>
+            <div class="match-body">
+              <b class="match-title">Bayern Munich vs Ajax</b>
+              <span class="match-date">Tue 5 Jan 2027 · Gates 11:00</span>
+              <span class="match-venue">Kakamega Sports City Stadium</span>
+              <div class="match-foot">
+                <span class="match-price">From KSh 2,500 <small>per seat</small></span>
+                <span class="match-cta">Buy tickets <span aria-hidden="true">→</span></span>
+              </div>
+            </div>
+          </a>
+
+          <a class="match-card" href="#" data-stub>
+            <div class="match-top">
+              <div class="match-teams"><span class="match-badge" aria-hidden="true">GM</span><span class="match-badge" aria-hidden="true">AL</span></div>
+              
+            </div>
+            <div class="match-body">
+              <b class="match-title">Gor Mahia vs AFC Leopards</b>
+              <span class="match-date">Sat 16 Jan 2027 · Gates 13:00</span>
+              <span class="match-venue">Kakamega Sports City Stadium</span>
+              <div class="match-foot">
+                <span class="match-price">From KSh 500 <small>per seat</small></span>
+                <span class="match-cta">Buy tickets <span aria-hidden="true">→</span></span>
+              </div>
+            </div>
+          </a>
+
+          <a class="match-card" href="#" data-stub>
+            <div class="match-top">
+              <div class="match-teams"><span class="match-badge" aria-hidden="true">HS</span><span class="match-badge" aria-hidden="true">UC</span></div>
+              
+            </div>
+            <div class="match-body">
+              <b class="match-title">Harambee Stars vs Uganda Cranes</b>
+              <span class="match-date">Wed 27 Jan 2027 · Gates 15:00</span>
+              <span class="match-venue">Kakamega Sports City Stadium</span>
+              <div class="match-foot">
+                <span class="match-price">From KSh 1,000 <small>per seat</small></span>
+                <span class="match-cta">Buy tickets <span aria-hidden="true">→</span></span>
+              </div>
+            </div>
+          </a>
+
+          <a class="match-card" href="#" data-stub>
+            <div class="match-top">
+              <div class="match-teams"><span class="match-badge" aria-hidden="true">T</span><span class="match-badge" aria-hidden="true">K</span></div>
+              
+            </div>
+            <div class="match-body">
+              <b class="match-title">Tusker vs KCB</b>
+              <span class="match-date">Sun 7 Feb 2027 · Gates 13:00</span>
+              <span class="match-venue">Kakamega Sports City Stadium</span>
+              <div class="match-foot">
+                <span class="match-price">From KSh 300 <small>per seat</small></span>
+                <span class="match-cta">Buy tickets <span aria-hidden="true">→</span></span>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= THE STADIUM ======================= -->
+    <section class="section section-stadium" id="stadium" aria-label="Kakamega Sports City Stadium">
+      <div class="container">
+        <div class="stadium-grid">
+          <div class="carousel" id="stadiumCarousel" role="region" aria-roledescription="carousel" aria-label="Photos of the stadium">
+            <img class="carousel-slide is-active" src="assets/stadium-exterior.svg" alt="The stadium from outside on a sunny day: a white latticed facade with two large red, black and white shields." />
+            <img class="carousel-slide" src="assets/stadium-bowl.svg" alt="Inside the stadium from the upper tier: rows of black, red and green seats around the pitch, under the roof." />
+            <img class="carousel-slide" src="assets/stadium-stands.svg" alt="The stands inside the stadium: red, black and green seats in two tiers beside the pitch, under the roof structure." />
+            <div class="carousel-ui">
+              <span class="carousel-label" id="carouselLabel">Photo 1 of 3</span>
+              <div class="carousel-dots" role="group" aria-label="Choose a photo">
+                <button class="carousel-dot is-active" type="button" aria-label="Show photo 1" aria-pressed="true"></button>
+                <button class="carousel-dot" type="button" aria-label="Show photo 2" aria-pressed="false"></button>
+                <button class="carousel-dot" type="button" aria-label="Show photo 3" aria-pressed="false"></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="stadium-copy">
+            <p class="eyebrow">The Stadium</p>
+            <h2 class="stadium-title">Kakamega Sports City Stadium</h2>
+            <p class="stadium-text">Welcome to the Kakamega Sports City Stadium, a 60,000-seat venue built for the passion of sports and the energy of live entertainment. This is where Kenya's sporting ambition meets the world.</p>
+            <ul class="stats">
+              <li><b>60,000</b><span>seats</span></li>
+              <li><b>Kakamega</b><span>Kenya</span></li>
+              <li><b>AFCON</b><span>2027 host city</span></li>
+            </ul>
+            <a href="#" data-stub class="btn btn-green btn-about">About the Stadium
+              <svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= HOSPITALITY ======================= -->
+    <section class="section section-tight" id="hospitality" aria-label="Hospitality">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">Hospitality</h2>
+        </div>
+        <div class="hosp-grid">
+
+          <a class="hosp-card" href="#" data-stub data-zone="gold">
+            <div class="hosp-media">
+              <span class="hosp-chip">Gold</span>
+            </div>
+            <div class="hosp-body">
+              <b class="hosp-name">Gold</b>
+              <span class="hosp-sub">Hospitality sections H01–H05</span>
+              <span class="hosp-tag">Elevated Match-Day Hospitality</span>
+              <ul class="hosp-list">
+                <li><span class="tick" aria-hidden="true">✓</span>VIP entrance into Kakamega Sports City Stadium</li>
+                <li><span class="tick" aria-hidden="true">✓</span>Access to the Gold Hospitality Suite within the stadium.</li>
+              </ul>
+              <div class="hosp-foot">
+                <span class="hosp-pill">What you get</span>
+              </div>
+            </div>
+          </a>
+
+          <a class="hosp-card" href="#" data-stub data-zone="platinum">
+            <div class="hosp-media">
+              <span class="hosp-chip">Platinum</span>
+              <span class="hosp-chip hosp-chip-sold">Sold out</span>
+            </div>
+            <div class="hosp-body">
+              <b class="hosp-name">Platinum</b>
+              <span class="hosp-sub">Level 2 · main stand</span>
+              <span class="hosp-tag">Premium Match-Day Hospitality</span>
+              <ul class="hosp-list">
+                <li><span class="tick" aria-hidden="true">✓</span>Exclusive VIP entrance into Kakamega Sports City Stadium</li>
+                <li><span class="tick" aria-hidden="true">✓</span>Access to the Platinum Hospitality Lounge within the stadium.</li>
+              </ul>
+              <div class="hosp-foot">
+                <span class="hosp-sale"><small>Platinum</small>Sold out</span>
+                <span class="hosp-pill">What you get</span>
+              </div>
+            </div>
+          </a>
+
+          <a class="hosp-card" href="#" data-stub data-zone="skybox">
+            <div class="hosp-media">
+              <span class="hosp-chip">Whole box</span>
+            </div>
+            <div class="hosp-body">
+              <b class="hosp-name">Skybox</b>
+              <span class="hosp-sub">Level 2 · boxes round the stadium</span>
+              <ul class="hosp-list">
+                <li><span class="tick" aria-hidden="true">✓</span>Your own box, sold whole</li>
+                <li><span class="tick" aria-hidden="true">✓</span>Every seat in it is yours</li>
+              </ul>
+              <div class="hosp-foot">
+                <span class="hosp-enquiry">Booked by e-mail</span>
+                <span class="hosp-pill">What you get</span>
+              </div>
+            </div>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= GETTING THERE ======================= -->
+    <section class="section section-tight" id="getting-there" aria-label="Getting there">
+      <div class="container">
+        <h2 class="section-title section-title-mb">Getting there</h2>
+        <dl class="info-list">
+          <div class="info-item">
+            <span class="info-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.1-7-11a7 7 0 1 1 14 0c0 4.9-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+            </span>
+            <dt>Address</dt>
+            <dd>Kakamega Sports City Stadium, Kakamega, Kenya. <a class="directions" href="https://www.google.com/maps/dir/?api=1&amp;destination=0.2827,34.7519" target="_blank" rel="noopener noreferrer">Get directions</a></dd>
+            <dd class="note">Your gate and entrance are printed on your ticket.</dd>
+          </div>
+          <div class="info-item">
+            <span class="info-icon" aria-hidden="true">
+              <svg viewBox="0 -960 960 960" width="24" height="24" fill="currentColor"><path d="M160-160v-30.77h640V-160H160Zm573.77-195.92L160-523.08V-758l50.54 14.31 46.15 135.54 174.77 50.84-32.92-333.46 66.23 19.54L586-512.08l175.31 51.23q16.61 4.7 27.65 18.97Q800-427.62 800-409.54q0 25.08-19.35 43.31-19.34 18.23-46.88 10.31Z"/></svg>
+            </span>
+            <dt>Flying in</dt>
+            <dd>Fly to Kisumu International Airport (KIS), then drive about 50 km to the stadium.</dd>
+          </div>
+        </dl>
+        <div class="map-wrap">
+          <iframe title="Kakamega Sports City Stadium" src="https://maps.google.com/maps?q=0.2827,34.7519&amp;z=14&amp;hl=en&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= QUESTIONS ======================= -->
+    <section class="section section-tight" id="questions" aria-label="Questions">
+      <div class="container">
+        <h2 class="section-title section-title-mb">Questions</h2>
+        <div class="faq">
+          <details>
+            <summary>How do I get my tickets?<span class="chev" aria-hidden="true"></span></summary>
+            <p>By SMS and e-mail straight after you pay. They are also under My tickets: log in with the phone or e-mail you bought with.</p>
+          </details>
+          <details>
+            <summary>Can I sit next to my friends?<span class="chev" aria-hidden="true"></span></summary>
+            <p>Yes. Pick seats together on the stadium map when you buy — seats in the same block are allocated side by side in one order.</p>
+          </details>
+          <details>
+            <summary>What does 'No Re-entry' mean?<span class="chev" aria-hidden="true"></span></summary>
+            <p>Once you leave the stadium, your ticket cannot be scanned back in. Please plan to stay inside for the full match.</p>
+          </details>
+          <details>
+            <summary>How can I pay?<span class="chev" aria-hidden="true"></span></summary>
+            <p>Pay with M-Pesa mobile money or by card. Card details never touch this site.</p>
+          </details>
+        </div>
+        <a href="#" data-stub class="all-q">All questions
+          <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================= FOOTER ======================= -->
+  <footer class="site-footer">
+    <img class="footer-mark" src="assets/logo.svg" alt="" aria-hidden="true" />
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <a class="footer-brand" href="#top" aria-label="Kakamega Sports City, home">
+          <img src="assets/logo.svg" alt="" width="72" height="48" />
+          <span>Kakamega<br />Sports City</span>
+        </a>
+
+        <div class="footer-cols">
+          <div class="footer-col">
+            <h3>Buy</h3>
+            <ul>
+              <li><a href="#stadium">Match info</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h3>Help</h3>
+            <ul>
+              <li><a href="#" data-stub>About the Stadium</a></li>
+              <li><a href="#" data-stub>My tickets</a></li>
+              <li><a href="#" data-stub>Frequently Asked Questions</a></li>
+              <li><a href="#" data-stub>Help and contact</a></li>
+              <li><a href="#getting-there">Getting there</a></li>
+              <li><a href="#" data-stub>Log in</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h3>Legal</h3>
+            <ul>
+              <li><a href="#" data-stub>Ticketing and Admission Terms</a></li>
+              <li><a href="#" data-stub>Terms of Use</a></li>
+              <li><a href="#" data-stub>Privacy Policy</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h3>Contact</h3>
+            <ul>
+              <li><a href="mailto:info@kakamegasportscity.com">Contact us</a></li>
+              <li><a href="#" data-stub>Partner with us</a></li>
+              <li><a class="footer-email" href="mailto:info@kakamegasportscity.com">info@<wbr />kakamegasportscity.com</a></li>
+            </ul>
+            <p class="footer-addr">Kakamega, Kenya</p>
+          </div>
+        </div>
+      </div>
+
+      <ul class="footer-trust" aria-label="Buying here">
+        <li>
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4.5 5.8v5.7c0 4.7 3.2 7.6 7.5 8.8 4.3-1.2 7.5-4.1 7.5-8.8V5.8L12 3Z"/><path d="m9 11.8 2.1 2.1 4-4.1"/></svg>
+          <span><b>Official ticket seller</b> for Bayern Munich vs Ajax at Kakamega Sports City</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M2.5 10h19"/><path d="M6.5 15h4"/></svg>
+          <span><b>Secure mobile money and card</b> Card details never touch this site</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>
+          <span><b>Secure tickets</b> By SMS and e-mail, and under My tickets</span>
+        </li>
+      </ul>
+
+      <div class="footer-bottom">
+        <p>© 2026 Kakamega Sports City · Kakamega, Kenya.</p>
+        <ul class="socials">
+          <li><a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Kakamega Sports City on Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg></a></li>
+          <li><a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="Kakamega Sports City on X"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 4l16 16M20 4 4 20"/></svg></a></li>
+          <li><a href="https://www.tiktok.com" target="_blank" rel="noopener noreferrer" aria-label="Kakamega Sports City on TikTok"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4v10.5a3.5 3.5 0 1 1-3-3.46"/><path d="M14 4c.5 2.5 2.2 4 4.5 4.2"/></svg></a></li>
+          <li><a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer" aria-label="Kakamega Sports City on YouTube"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="m10 9.5 5 2.5-5 2.5Z" fill="currentColor" stroke="none"/></svg></a></li>
+          <li><a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Kakamega Sports City on Facebook"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.2c0-.9.3-1.5 1.6-1.5h1.4V5.1c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9V11H8v3h2.4v7Z"/></svg></a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

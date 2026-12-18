@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0e0c10"/>
+      <stop offset=".5" stop-color="#2a1622"/>
+      <stop offset=".78" stop-color="#6b2f1c"/>
+      <stop offset="1" stop-color="#d06a2b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".55" r=".6">
+      <stop offset="0" stop-color="#ffb35f" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#ffb35f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pitch" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2f7a3f"/>
+      <stop offset="1" stop-color="#174a25"/>
+    </linearGradient>
+    <filter id="b"><feGaussianBlur stdDeviation="16"/></filter>
+  </defs>
+  <rect width="1440" height="900" fill="url(#sky)"/>
+  <rect width="1440" height="900" fill="url(#glow)"/>
+
+  <!-- stadium bowl silhouette -->
+  <ellipse cx="820" cy="560" rx="560" ry="170" fill="#0c0a0e"/>
+  <ellipse cx="820" cy="545" rx="530" ry="150" fill="#191018"/>
+  <ellipse cx="820" cy="545" rx="530" ry="150" fill="none" stroke="#ffb35f" stroke-opacity=".7" stroke-width="5"/>
+  <ellipse cx="820" cy="560" rx="560" ry="170" fill="none" stroke="#ffb35f" stroke-opacity=".3" stroke-width="3"/>
+
+  <!-- roof masts + floodlights -->
+  <g stroke="#0c0a0e" stroke-width="10" stroke-linecap="round">
+    <path d="M300 486v-120"/><path d="M480 420v-130"/><path d="M700 392v-136"/><path d="M940 392v-136"/><path d="M1160 420v-130"/><path d="M1330 486v-120"/>
+  </g>
+  <g fill="#ffe2ae" filter="url(#b)">
+    <circle cx="480" cy="288" r="14"/><circle cx="700" cy="254" r="14"/><circle cx="940" cy="254" r="14"/><circle cx="1160" cy="288" r="14"/>
+  </g>
+
+  <!-- inner bowl -->
+  <ellipse cx="820" cy="560" rx="430" ry="112" fill="#120d13"/>
+  <ellipse cx="820" cy="560" rx="430" ry="112" fill="none" stroke="#e3652e" stroke-opacity=".45" stroke-width="3"/>
+  <ellipse cx="820" cy="585" rx="330" ry="78" fill="#0e0c10"/>
+
+  <!-- pitch -->
+  <path d="M300 900 C 420 760 660 706 820 706 C 980 706 1220 760 1340 900 Z" fill="url(#pitch)"/>
+  <g opacity=".16" fill="#bff0a8">
+    <path d="M500 900 640 715 740 715 640 900Z"/>
+    <path d="M760 900 790 706 880 706 870 900Z"/>
+    <path d="M980 900 940 712 1040 720 1120 900Z"/>
+  </g>
+  <path d="M580 838 C 700 780 900 770 1080 828" fill="none" stroke="#f2efe4" stroke-opacity=".85" stroke-width="4"/>
+  <ellipse cx="820" cy="806" rx="86" ry="26" fill="none" stroke="#f2efe4" stroke-opacity=".85" stroke-width="4"/>
+
+  <!-- warm light bloom -->
+  <g fill="#ffd48a" filter="url(#b)" opacity=".8">
+    <circle cx="1180" cy="620" r="10"/><circle cx="1260" cy="640" r="8"/><circle cx="1120" cy="646" r="8"/>
+  </g>
+</svg>

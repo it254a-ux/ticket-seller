@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Bayern Munich badge">
+  <defs>
+    <clipPath id="bav-inner"><circle cx="80" cy="80" r="55"/></clipPath>
+    <pattern id="bav-lozenge" width="22" height="22" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="22" height="22" fill="#f4f6fa"/>
+      <rect width="11" height="11" fill="#0066b3"/>
+      <rect x="11" y="11" width="11" height="11" fill="#0066b3"/>
+    </pattern>
+    <path id="bav-top" d="M18 57.4A66 66 0 0 1 142 57.4" fill="none"/>
+    <path id="bav-bottom" d="M20 104A66 66 0 0 0 140 104" fill="none"/>
+  </defs>
+  <circle cx="80" cy="80" r="77" fill="#dc052d"/>
+  <circle cx="80" cy="80" r="67" fill="none" stroke="#ffffff" stroke-width="2.5"/>
+  <g clip-path="url(#bav-inner)">
+    <rect x="20" y="20" width="120" height="120" fill="url(#bav-lozenge)"/>
+  </g>
+  <circle cx="80" cy="80" r="55" fill="none" stroke="#ffffff" stroke-width="3.5"/>
+  <text font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff" letter-spacing="1.2">
+    <textPath href="#bav-top" startOffset="50%" text-anchor="middle">FC BAYERN MÜNCHEN</textPath>
+  </text>
+  <text font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#ffffff" letter-spacing="1.6">
+    <textPath href="#bav-bottom" startOffset="50%" text-anchor="middle">SINCE 1900</textPath>
+  </text>
+</svg>

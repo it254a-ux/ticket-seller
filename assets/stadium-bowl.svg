@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <pattern id="seats-a" width="30" height="10" patternUnits="userSpaceOnUse">
+      <rect width="30" height="10" fill="#b9b6ae"/>
+      <rect x="1.5" y="1.8" width="8" height="6.4" rx="2" fill="#16161b"/>
+      <rect x="11.5" y="1.8" width="8" height="6.4" rx="2" fill="#be1e1e"/>
+      <rect x="21.5" y="1.8" width="8" height="6.4" rx="2" fill="#127a3f"/>
+      <rect y="9.1" width="30" height=".9" fill="#000" opacity=".25"/>
+    </pattern>
+    <pattern id="seats-b" width="40" height="10" patternUnits="userSpaceOnUse">
+      <rect width="40" height="10" fill="#b3b0a8"/>
+      <rect x="1.5" y="1.8" width="8" height="6.4" rx="2" fill="#127a3f"/>
+      <rect x="11.5" y="1.8" width="8" height="6.4" rx="2" fill="#16161b"/>
+      <rect x="21.5" y="1.8" width="8" height="6.4" rx="2" fill="#16161b"/>
+      <rect x="31.5" y="1.8" width="8" height="6.4" rx="2" fill="#be1e1e"/>
+      <rect y="9.1" width="40" height=".9" fill="#000" opacity=".25"/>
+    </pattern>
+    <pattern id="seats-c" width="36" height="10" patternUnits="userSpaceOnUse">
+      <rect width="36" height="10" fill="#bcb9b1"/>
+      <rect x="1.5" y="1.8" width="7.6" height="6.4" rx="2" fill="#be1e1e"/>
+      <rect x="11" y="1.8" width="7.6" height="6.4" rx="2" fill="#be1e1e"/>
+      <rect x="20.5" y="1.8" width="7.6" height="6.4" rx="2" fill="#16161b"/>
+      <rect x="28.5" y="1.8" width="6" height="6.4" rx="2" fill="#127a3f"/>
+      <rect y="9.1" width="36" height=".9" fill="#000" opacity=".25"/>
+    </pattern>
+    <clipPath id="stands-clip">
+      <path d="M480 380m-620 0a620 330 0 1 0 1240 0a620 330 0 1 0-1240 0ZM480 380m-390 0a390 185 0 1 1 780 0a390 185 0 1 1-780 0Z" clip-rule="evenodd"/>
+    </clipPath>
+    <clipPath id="pitch-clip"><ellipse cx="480" cy="392" rx="330" ry="140"/></clipPath>
+    <linearGradient id="pitch" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4a9852"/>
+      <stop offset="1" stop-color="#2f7239"/>
+    </linearGradient>
+    <linearGradient id="roof-shade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b0a0d" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#0b0a0d" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="640" fill="#0e0c10"/>
+
+  <!-- outer / upper tier seat bands -->
+  <g clip-path="url(#stands-clip)">
+    <rect x="0" y="0" width="960" height="640" fill="url(#seats-b)"/>
+    <!-- tier divider -->
+    <ellipse cx="480" cy="380" rx="505" ry="258" fill="none" stroke="#0e0c10" stroke-width="14"/>
+    <ellipse cx="480" cy="380" rx="505" ry="258" fill="none" stroke="#f0ede5" stroke-opacity=".35" stroke-width="2"/>
+    <!-- inner (lower) tier -->
+    <ellipse cx="480" cy="380" rx="448" ry="222" fill="url(#seats-a)"/>
+    <ellipse cx="480" cy="380" rx="448" ry="222" fill="none" stroke="#0e0c10" stroke-width="10"/>
+    <!-- front wall around the pitch -->
+    <ellipse cx="480" cy="380" rx="392" ry="186" fill="none" stroke="#1c1920" stroke-width="12"/>
+    <ellipse cx="480" cy="380" rx="392" ry="186" fill="none" stroke="#f0ede5" stroke-opacity=".28" stroke-width="2"/>
+    <!-- radial aisles -->
+    <g stroke="#e9e5db" stroke-opacity=".42" stroke-width="5" fill="none">
+      <path d="M480 380 L-60 260"/><path d="M480 380 L110 170"/>
+      <path d="M480 380 L250 110"/><path d="M480 380 L390 76"/>
+      <path d="M480 380 L570 76"/><path d="M480 380 L710 110"/>
+      <path d="M480 380 L850 170"/><path d="M480 380 L1020 260"/>
+      <path d="M480 380 L-120 430"/><path d="M480 380 L1080 430"/>
+    </g>
+  </g>
+
+  <!-- pitch surround -->
+  <ellipse cx="480" cy="388" rx="352" ry="158" fill="#17141a"/>
+  <!-- pitch -->
+  <g clip-path="url(#pitch-clip)">
+    <rect x="120" y="240" width="720" height="320" fill="url(#pitch)"/>
+    <g fill="#7cc07f" opacity=".28">
+      <rect x="150" y="240" width="34" height="320"/><rect x="218" y="240" width="34" height="320"/>
+      <rect x="286" y="240" width="34" height="320"/><rect x="354" y="240" width="34" height="320"/>
+      <rect x="422" y="240" width="34" height="320"/><rect x="490" y="240" width="34" height="320"/>
+      <rect x="558" y="240" width="34" height="320"/><rect x="626" y="240" width="34" height="320"/>
+      <rect x="694" y="240" width="34" height="320"/><rect x="762" y="240" width="34" height="320"/>
+    </g>
+    <g fill="none" stroke="#f2efe6" stroke-width="3.4" opacity=".92">
+      <line x1="480" y1="240" x2="480" y2="540"/>
+      <ellipse cx="480" cy="392" rx="46" ry="20"/>
+      <circle cx="480" cy="392" r="3" fill="#f2efe6" stroke="none"/>
+      <path d="M150 330 H236 V452 H150"/>
+      <path d="M330 300 H236 V482 H330"/>
+      <path d="M810 330 H724 V452 H810"/>
+      <path d="M630 300 H724 V482 H630"/>
+    </g>
+  </g>
+
+  <!-- roof shadow over the top -->
+  <rect width="960" height="230" fill="url(#roof-shade)"/>
+
+  <!-- roof structure -->
+  <path d="M0 0 H960 V64 C 760 26 200 26 0 64 Z" fill="#100e14"/>
+  <g fill="none" stroke="#34313c" stroke-width="3">
+    <path d="M0 46 C 240 12 720 12 960 46"/>
+    <path d="M0 74 C 240 36 720 36 960 74"/>
+    <path d="M0 100 C 240 58 720 58 960 100"/>
+  </g>
+  <!-- hanging lights -->
+  <g fill="#ffe6b5">
+    <circle cx="120" cy="62" r="4"/><circle cx="240" cy="50" r="4"/><circle cx="360" cy="43" r="4"/>
+    <circle cx="480" cy="41" r="4"/><circle cx="600" cy="43" r="4"/><circle cx="720" cy="50" r="4"/>
+    <circle cx="840" cy="62" r="4"/>
+  </g>
+
+  <!-- near-side rail at the bottom -->
+  <path d="M0 640 V590 C 240 552 720 552 960 590 V640 Z" fill="#121016"/>
+  <path d="M0 590 C 240 552 720 552 960 590" fill="none" stroke="#d9d5ca" stroke-opacity=".7" stroke-width="3"/>
+  <path d="M0 608 C 240 572 720 572 960 608" fill="none" stroke="#d9d5ca" stroke-opacity=".25" stroke-width="2"/>
+</svg>
