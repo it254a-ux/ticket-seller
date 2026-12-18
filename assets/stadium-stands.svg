@@ -78,7 +78,7 @@
   </g>
   <!-- upper fascia with branding -->
   <path d="M0 344 C 320 310 640 300 960 308 L960 336 C 640 328 320 340 0 376 Z" fill="#f0f0ed"/>
-  <text x="480" y="341" transform="rotate(-2.5 480 341)" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="800" letter-spacing="5" fill="#23252b">KAKAMEGA SPORTS CITY</text>
+  <text x="480" y="341" transform="rotate(-2.5 480 341)" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="800" letter-spacing="5" fill="#23252b">TALANTA SPORTS CITY</text>
 
   <!-- lower tier -->
   <g transform="skewY(-5.6)">
@@ -95,7 +95,7 @@
   <!-- front barrier / boards -->
   <path d="M0 534 C 320 486 640 472 960 478 L960 516 C 640 512 320 526 0 566 Z" fill="#17151b"/>
   <path d="M0 534 C 320 486 640 472 960 478" fill="none" stroke="#f0ede5" stroke-opacity=".65" stroke-width="3"/>
-  <text x="440" y="521" transform="rotate(-3.6 440 521)" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="800" letter-spacing="4" fill="#f0ede5" opacity=".9">KAKAMEGA SPORTS CITY</text>
+  <text x="440" y="521" transform="rotate(-3.6 440 521)" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="800" letter-spacing="4" fill="#f0ede5" opacity=".9">TALANTA SPORTS CITY</text>
 
   <!-- pitch corner -->
   <path d="M0 640 V574 L960 522 V640 Z" fill="url(#pitch)"/>

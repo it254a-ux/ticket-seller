@@ -1,4 +1,4 @@
-/* Kakamega Sports City — page interactions
+/* Talanta Sports City — page interactions
    (theme toggle, mobile menu, photo carousel, FAQ chevrons are native, stub-link toast) */
 (() => {
   "use strict";

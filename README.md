@@ -1,7 +1,7 @@
-# Kakamega Sports City — match ticketing page (preview)
+# Talanta Sports City — match ticketing page (preview)
 
 A self-contained static mirror of the Talanta Sports City event landing page,
-rebranded for **Kakamega Sports City** — same teams (Bayern Munich vs Ajax),
+rebranded for **Talanta Sports City** — same teams (Bayern Munich vs Ajax),
 same date (Tue 5 Jan 2027), same pricing (from KSh 2,500 per seat), same
 layout and theme.
 
@@ -25,7 +25,7 @@ load from the web; everything else is local.
 | `index.html` | The whole page: header, hero, stadium, hospitality, getting there, FAQ, footer |
 | `styles.css` | Theme tokens + layout (light & dark mode) |
 | `script.js` | Theme toggle, mobile menu, photo carousel, stub-link toast |
-| `assets/logo.svg` | Kakamega Sports City brand mark |
+| `assets/logo.svg` | Talanta Sports City brand mark |
 | `assets/hero-bg.svg` | Hero backdrop (sunset, city lights, stadium silhouette) |
 | `assets/crest-bayern.svg`, `assets/crest-ajax.svg` | Stylised team badges (placeholders — not official club logos) |
 | `assets/stadium-exterior.svg`, `stadium-bowl.svg`, `stadium-stands.svg` | The 3 gallery photos (drawn placeholders) |
@@ -41,19 +41,19 @@ dark/light toggle, mobile menu).
 
 Adapted for Kakamega:
 
-- Brand name and logo — Kakamega Sports City
-- Venue — **Kakamega Sports City Stadium, Kakamega**
+- Brand name and logo — Talanta Sports City
+- Venue — **Talanta Sports City Stadium, Kakamega**
 - Map — centred on Kakamega (0.2827, 34.7519); "Flying in" is via Kisumu
   International Airport (KIS), ~50 km
-- Email — `info@kakamegasportscity.com` (placeholder)
-- Footer copyright — © 2026 Kakamega Sports City · Kakamega, Kenya
+- Email — `info@talantasportscity.com` (placeholder)
+- Footer copyright — © 2026 Talanta Sports City · Kakamega, Kenya
 
 ## Things to personalise
 
-- Stadium name / seat count / stats — search `Kakamega Sports City Stadium`
+- Stadium name / seat count / stats — search `Talanta Sports City Stadium`
   and the `stats` list in `index.html`
 - Price — `From KSh 2,500` in the hero
-- Contact email — `info@kakamegasportscity.com` in the footer
+- Contact email — `info@talantasportscity.com` in the footer
 - Real club crests / stadium photos — drop real image files into `assets/`
   and swap the `src` values (use only assets you have rights to)
 - Sub-pages (seat map, hospitality details, about, FAQ, legal, login, etc.)
