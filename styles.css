@@ -135,12 +135,12 @@ section[id] { scroll-margin-top: 24px; }
   color: #fff;
   text-decoration: none;
 }
-.brand-logo { width: 84px; height: auto; }
+.brand-logo { width: 84px; height: auto; flex: none; }
 .brand-name {
-  font-family: var(--font-cond);
-  font-weight: 700;
+  font-family: var(--font-display);
+  font-weight: 400;
   font-size: 22px;
-  letter-spacing: .045em;
+  letter-spacing: .01em;
   line-height: 1;
   text-transform: uppercase;
   white-space: nowrap;
@@ -173,6 +173,31 @@ section[id] { scroll-margin-top: 24px; }
   .brand-name { display: none; }
   .brand-logo { width: 76px; }
   .header-actions { gap: 6px; }
+}
+
+/* desktop header: inline nav, no hamburger */
+.header-nav { display: none; }
+@media (min-width: 900px) {
+  .header-inner { height: 76px; gap: 0; }
+  .brand { gap: 18px; }
+  .brand-logo { width: 120px; }
+  .brand-name { font-size: 28px; }
+  .header-nav { display: flex; align-items: center; gap: 36px; margin-left: 52px; }
+  .header-nav a {
+    color: rgba(255, 255, 255, .88);
+    text-decoration: none;
+    font-family: var(--font-cond);
+    font-weight: 500;
+    font-size: 20px;
+    letter-spacing: .02em;
+    transition: color .15s ease;
+  }
+  .header-nav a:hover { color: #fff; }
+  .menu-toggle { display: none; }
+  .header-actions { gap: 22px; }
+  .btn-header { height: 46px; padding: 0 20px; font-size: 16px; }
+  .btn-header .icon { display: none; }
+  .mobile-menu { top: 76px; }
 }
 
 .mobile-menu {
