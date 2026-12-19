@@ -832,10 +832,7 @@ section[id] { scroll-margin-top: 24px; }
 
 /* ---------- real stadium photos ---------- */
 
-.hosp-media { background: var(--night) center / cover no-repeat; }
-.hosp-card[data-zone="gold"] .hosp-media { background-image: url("assets/stadium-aerial-colour.jpg"); }
-.hosp-card[data-zone="platinum"] .hosp-media { background-image: url("assets/stadium-night-lights.jpg"); }
-.hosp-card[data-zone="skybox"] .hosp-media { background-image: url("assets/stadium-night-green.jpg"); }
+.hosp-media { background: var(--night) url("assets/hosp-sunset.jpg") center / cover no-repeat; }
 
 @media (min-width: 1200px) {
   .hero-bg img {
@@ -886,3 +883,61 @@ section[id] { scroll-margin-top: 24px; }
 }
 
 .stats b { text-transform: none; }
+
+/* ---------- hospitality cards (reference) ---------- */
+.hosp-chip-sold { display: none; }
+.hosp-name { font-weight: 700; }
+.hosp-card.is-soldout .hosp-pill { background: #edeae4; color: #6b6870; }
+.hosp-card.is-soldout:hover { transform: none; box-shadow: var(--shadow-card); }
+@media (min-width: 1200px) {
+  .hosp-grid { gap: calc(var(--u) * 21); }
+  #hospitality .section-title { font-size: calc(var(--u) * 42); }
+  .hosp-media { aspect-ratio: 534 / 334; }
+  .hosp-chip { left: calc(var(--u) * 15); top: calc(var(--u) * 15); padding: 0 calc(var(--u) * 15); height: calc(var(--u) * 42); display: inline-flex; align-items: center; font-size: calc(var(--u) * 19.5); }
+  .hosp-body { padding: calc(var(--u) * 15) calc(var(--u) * 21) calc(var(--u) * 18); gap: calc(var(--u) * 6); }
+  .hosp-name { font-size: calc(var(--u) * 48); }
+  .hosp-sub { font-size: calc(var(--u) * 19.5); }
+  .hosp-tag { font-size: calc(var(--u) * 21.5); margin-top: calc(var(--u) * 8); }
+  .hosp-list { gap: calc(var(--u) * 9); margin: calc(var(--u) * 17) 0 calc(var(--u) * 21); }
+  .hosp-list li { grid-template-columns: calc(var(--u) * 42) 1fr; gap: 0; font-size: calc(var(--u) * 22.5); line-height: calc(var(--u) * 34); }
+  .hosp-list .tick { font-size: calc(var(--u) * 26); line-height: calc(var(--u) * 34); }
+  .hosp-pill { min-height: calc(var(--u) * 60); padding: 0 calc(var(--u) * 22); font-size: calc(var(--u) * 20); }
+  .hosp-sale { font-size: calc(var(--u) * 29); }
+  .hosp-sale small { font-size: calc(var(--u) * 17); }
+  .hosp-enquiry { font-size: calc(var(--u) * 25); }
+  .hosp-card[data-zone="skybox"] .hosp-sub { margin-top: calc(var(--u) * 27); }
+  .hosp-card[data-zone="skybox"] .hosp-list { gap: calc(var(--u) * 22); margin-top: calc(var(--u) * 38); }
+}
+
+/* ---------- hospitality package page ---------- */
+.site-header--solid { position: relative; background: var(--night); }
+.pkg { padding: 28px 0 72px; }
+.pkg-inner { max-width: 940px; }
+.pkg-back { display: inline-block; margin-bottom: 16px; font-weight: 600; color: var(--primary); text-decoration: none; }
+.pkg-back:hover { text-decoration: underline; }
+.pkg-hero {
+  position: relative;
+  aspect-ratio: 16 / 7;
+  margin-bottom: 22px;
+  background: var(--night) url("assets/hosp-sunset.jpg") center bottom / cover no-repeat;
+}
+.pkg-title { font-family: var(--font-display); font-weight: 700; font-size: clamp(44px, 6.5vw, 84px); line-height: 1; text-transform: uppercase; color: var(--ink); margin-top: 6px; }
+.pkg-sub { margin-top: 10px; font-size: 20px; font-weight: 700; color: var(--ink); }
+.pkg-list { display: grid; gap: 12px; margin: 26px 0 8px; }
+.pkg-list li { display: grid; grid-template-columns: 34px 1fr; font-size: 18px; line-height: 1.5; }
+.pkg-list .tick { font-weight: 800; color: var(--primary); }
+[data-theme="dark"] .pkg-list .tick { color: #5fce8b; }
+.pkg-h2 { margin: 40px 0 14px; font-family: var(--font-body); font-weight: 800; font-size: 26px; color: var(--ink); }
+.pkg-know { display: grid; gap: 4px; }
+.pkg-know li { padding: 14px 16px; background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow-card); display: grid; gap: 2px; }
+.pkg-know b { color: var(--ink); }
+.pkg-know span { color: var(--muted); }
+.pkg-links { margin-top: 18px; }
+.pkg-links a { color: var(--primary); font-weight: 600; }
+.pkg-more { display: grid; gap: 4px; }
+.pkg-more a { display: grid; gap: 2px; padding: 14px 16px; background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow-card); text-decoration: none; }
+.pkg-more b { color: var(--ink); font-size: 18px; }
+.pkg-more span { color: var(--muted); }
+.pkg-more a:hover { box-shadow: var(--shadow-hover); }
+
+.hosp-body { display: flex; flex-direction: column; }
