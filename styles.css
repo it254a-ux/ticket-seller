@@ -921,3 +921,35 @@ section[id] { scroll-margin-top: 24px; }
 @media (max-width: 1199px) { .hero-price { margin-top: 16px; font-size: 17px; } }
 .hero-price b { color: #fff; font-weight: 700; }
 .hero-price a { color: #fff; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+
+/* ---------- stadium section (reference layout) ---------- */
+.carousel-ui { left: 0; right: 0; bottom: 18px; padding: 0; gap: 0; background: none; backdrop-filter: none; border-radius: 0; align-items: center; }
+.carousel-label { display: none; }
+.carousel-dots { gap: 18px; }
+.carousel-dot { width: 10px; height: 10px; border-radius: 50%; background: rgba(255, 255, 255, .55); }
+.carousel-dot.is-active { background: #fff; }
+.stats b { font-weight: 700; }
+.btn-about svg { margin-left: 6px; }
+@media (min-width: 900px) {
+  .stadium-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 0.83fr); }
+  .stadium-copy { order: 1; }
+  .carousel { order: 2; }
+}
+@media (min-width: 1200px) {
+  .section-stadium { padding: calc(var(--u) * 100) 0 calc(var(--u) * 90); }
+  .stadium-grid { grid-template-columns: minmax(0, 1fr) calc(var(--u) * 713); gap: calc(var(--u) * 72); }
+  .carousel { width: calc(var(--u) * 713); height: calc(var(--u) * 540); aspect-ratio: auto; border-radius: 0; }
+  .eyebrow { font-size: calc(var(--u) * 18.7); letter-spacing: .16em; font-weight: 700; margin-bottom: calc(var(--u) * 4); }
+  .stadium-title { font-size: calc(var(--u) * 87.7); line-height: 1; letter-spacing: .01em; }
+  .stadium-text { font-size: calc(var(--u) * 28.5); line-height: 1.6; margin-top: calc(var(--u) * 22); max-width: none; }
+  .stats { gap: calc(var(--u) * 5); margin-top: calc(var(--u) * 30); }
+  .stats li { padding: calc(var(--u) * 21) calc(var(--u) * 24) calc(var(--u) * 18); border-radius: calc(var(--u) * 4); }
+  .stats b { font-size: calc(var(--u) * 44); }
+  .stats span { font-size: calc(var(--u) * 18.4); margin-top: calc(var(--u) * 4); }
+  .btn-about { margin-top: calc(var(--u) * 37); min-height: calc(var(--u) * 71); padding: 0 calc(var(--u) * 34) 0 calc(var(--u) * 30); font-size: calc(var(--u) * 22.4); font-weight: 700; border-radius: calc(var(--u) * 4); gap: calc(var(--u) * 12); }
+  .carousel-ui { bottom: calc(var(--u) * 35); }
+  .carousel-dots { gap: calc(var(--u) * 24); }
+  .carousel-dot { width: calc(var(--u) * 12); height: calc(var(--u) * 12); }
+}
+
+.stats b { text-transform: none; }
