@@ -890,3 +890,15 @@ section[id] { scroll-margin-top: 24px; }
   .hero-actions { margin-top: 38px; }
   .btn-hero { height: 62px; padding: 0 51px; font-size: 21px; }
 }
+
+/* ---------- real stadium photos ---------- */
+.match-top {
+  background:
+    linear-gradient(rgba(14, 12, 16, .45), rgba(14, 12, 16, .6)),
+    var(--card-img, url("assets/stadium-plate.svg")) center / cover no-repeat,
+    var(--night);
+}
+.hosp-media { background: var(--night) center / cover no-repeat; }
+.hosp-card[data-zone="gold"] .hosp-media { background-image: url("assets/stadium-aerial-colour.jpg"); }
+.hosp-card[data-zone="platinum"] .hosp-media { background-image: url("assets/stadium-night-lights.jpg"); }
+.hosp-card[data-zone="skybox"] .hosp-media { background-image: url("assets/stadium-night-green.jpg"); }
