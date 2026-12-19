@@ -26,7 +26,7 @@ load from the web; everything else is local.
 | `styles.css` | Theme tokens + layout (light & dark mode) |
 | `script.js` | Theme toggle, mobile menu, photo carousel, stub-link toast |
 | `assets/logo.svg` | Talanta Sports City brand mark |
-| `assets/hero-bg.svg` | Hero backdrop (sunset, city lights, stadium silhouette) |
+| `assets/hero-photo.jpg` | Hero backdrop (sunset, city lights, stadium silhouette) |
 | `assets/crest-bayern.svg`, `assets/crest-ajax.svg` | Stylised team badges (placeholders — not official club logos) |
 | `assets/stadium-exterior.svg`, `stadium-bowl.svg`, `stadium-stands.svg` | The 3 gallery photos (drawn placeholders) |
 | `assets/stadium-plate.svg` | Photo plate used at the top of the hospitality cards |

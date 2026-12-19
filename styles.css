@@ -843,3 +843,50 @@ section[id] { scroll-margin-top: 24px; }
 .match-price small { font-size: 12px; font-weight: 500; color: var(--muted); }
 .match-cta { font-size: 14px; font-weight: 700; color: var(--primary); white-space: nowrap; }
 [data-theme="dark"] .match-cta { color: #5fce8b; }
+
+/* ---------- reference match: wide header + hero (desktop) ---------- */
+.hero-bg { background: var(--night); }
+.hero-bg img {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: auto;
+  max-width: none;
+  height: 100%;
+  object-fit: initial;
+}
+.hero-bg::after {
+  background:
+    linear-gradient(90deg, rgba(14, 12, 16, .7) 0%, rgba(14, 12, 16, .35) 55%, rgba(14, 12, 16, 0) 85%),
+    linear-gradient(180deg, rgba(14, 12, 16, .5) 0%, rgba(14, 12, 16, 0) 20%, rgba(14, 12, 16, 0) 75%, rgba(14, 12, 16, .55) 100%);
+}
+@media (min-width: 900px) {
+  .hero-bg::after { background: linear-gradient(90deg, rgba(14, 12, 16, .35) 0%, rgba(14, 12, 16, 0) 55%); }
+  .header-nav a { font-family: var(--font-body); font-weight: 400; }
+}
+@media (min-width: 1200px) {
+  :root { --maxw: 1800px; --pad: 78px; }
+  .header-inner { height: 95px; }
+  .brand { gap: 20px; }
+  .brand-logo { width: 160px; margin-left: 7px; }
+  .brand-name { font-size: 31px; letter-spacing: .01em; }
+  .header-nav { gap: 49px; margin-left: 84px; }
+  .header-nav a { font-size: 24px; letter-spacing: 0; }
+  .header-actions { gap: 24px; }
+  .btn-header { height: 60px; padding: 0 21px; font-size: 21px; font-weight: 700; }
+  .mobile-menu { top: 95px; }
+  .icon-btn { width: 48px; height: 48px; }
+  .icon-btn .icon { width: 28px; height: 28px; }
+
+  .hero { min-height: 100svh; align-items: flex-start; }
+  .hero-inner { padding-top: 227px; padding-bottom: 24px; }
+  .hero-bg::after { background: none; }
+  .hero-crests { gap: 30px; margin-bottom: 40px; }
+  .hero-crests img { width: 126px; height: 126px; box-shadow: none; }
+  .crest-divider { height: 95px; }
+  .hero h1 { font-size: clamp(100px, 8.18vw, 170px); letter-spacing: .01em; }
+  .hero-meta { margin-top: 26px; font-size: 25.5px; line-height: 1.45; }
+  .hero-date { font-weight: 600; }
+  .hero-actions { margin-top: 38px; }
+  .btn-hero { height: 62px; padding: 0 51px; font-size: 21px; }
+}
