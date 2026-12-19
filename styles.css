@@ -780,69 +780,7 @@ section[id] { scroll-margin-top: 24px; }
   }
 }
 
-/* ---------- upcoming matches ---------- */
-.section-matches { padding: 40px 0 16px; }
-.match-grid { display: grid; gap: 10px; }
-@media (min-width: 640px) { .match-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (min-width: 900px) { .match-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
-.match-card {
-  display: flex;
-  flex-direction: column;
-  overflow: hidden;
-  border-radius: var(--radius);
-  background: var(--surface);
-  color: var(--body);
-  text-decoration: none;
-  box-shadow: var(--shadow-card);
-  transition: transform .18s ease, box-shadow .18s ease;
-}
-.match-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-hover); }
-.match-top {
-  position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 96px;
-  background: var(--night) url("assets/stadium-plate.svg") 60% 85% / cover no-repeat;
-}
-.match-teams { display: flex; align-items: center; gap: 14px; }
-.match-teams img, .match-badge { width: 44px; height: 44px; }
-.match-badge {
-  display: grid;
-  place-items: center;
-  border-radius: 50%;
-  background: #fff;
-  color: #14121a;
-  font-family: var(--font-cond);
-  font-weight: 700;
-  font-size: 16px;
-}
-.match-chip {
-  position: absolute;
-  left: 10px;
-  top: 10px;
-  padding: 3px 8px;
-  background: #fff;
-  color: #14121a;
-  font-size: 12px;
-  font-weight: 700;
-}
-.match-body { display: flex; flex-direction: column; gap: 4px; padding: 14px; flex: 1; }
-.match-title { font-size: 18px; line-height: 1.25; color: var(--ink); }
-.match-date { font-size: 14px; font-weight: 600; color: var(--ink); }
-.match-venue { font-size: 13px; color: var(--muted); }
-.match-foot {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  margin-top: auto;
-  padding-top: 12px;
-}
-.match-price { font-size: 15px; font-weight: 700; color: var(--ink); }
-.match-price small { font-size: 12px; font-weight: 500; color: var(--muted); }
-.match-cta { font-size: 14px; font-weight: 700; color: var(--primary); white-space: nowrap; }
-[data-theme="dark"] .match-cta { color: #5fce8b; }
+
 
 /* ---------- reference match: wide header + hero (desktop) ---------- */
 .hero-bg { background: var(--night); }
@@ -893,12 +831,7 @@ section[id] { scroll-margin-top: 24px; }
 }
 
 /* ---------- real stadium photos ---------- */
-.match-top {
-  background:
-    linear-gradient(rgba(14, 12, 16, .45), rgba(14, 12, 16, .6)),
-    var(--card-img, url("assets/stadium-plate.svg")) center / cover no-repeat,
-    var(--night);
-}
+
 .hosp-media { background: var(--night) center / cover no-repeat; }
 .hosp-card[data-zone="gold"] .hosp-media { background-image: url("assets/stadium-aerial-colour.jpg"); }
 .hosp-card[data-zone="platinum"] .hosp-media { background-image: url("assets/stadium-night-lights.jpg"); }

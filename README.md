@@ -60,4 +60,4 @@ Venue details:
   are **not built yet** — those links are marked `data-stub` and show a
   "Preview only" toast instead of navigating.
 
-- **Matches:** the hero shows the featured match; the *Upcoming matches* section lists every match as a card in `index.html` (copy a `match-card` block to add one). The 3 extra fixtures and prices are **sample placeholders** — replace them with your real ones.
+- **Matches:** the hero shows the featured match; the hero shows the featured match. The sample *Upcoming matches* list was removed (placeholder fixtures).
