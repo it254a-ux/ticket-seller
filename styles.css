@@ -879,7 +879,7 @@ section[id] { scroll-margin-top: 24px; }
   .icon-btn .icon { width: calc(var(--u) * 28); height: calc(var(--u) * 28); }
 
   .hero { min-height: 100svh; align-items: flex-start; }
-  .hero-inner { padding-top: calc(var(--u) * 227); padding-bottom: calc(var(--u) * 24); }
+  .hero-inner { padding-top: calc(var(--u) * 227); padding-bottom: calc(var(--u) * 60); }
   .hero-bg::after { background: none; }
   .hero-crests { gap: calc(var(--u) * 30); margin-bottom: calc(var(--u) * 42); }
   .hero-crests img { width: calc(var(--u) * 126); height: calc(var(--u) * 126); box-shadow: none; }
@@ -887,9 +887,9 @@ section[id] { scroll-margin-top: 24px; }
   .hero h1 { font-size: calc(var(--u) * 156.4); letter-spacing: .01em; }
   .hero-meta { margin-top: calc(var(--u) * 22); font-size: calc(var(--u) * 25.5); line-height: 1.45; }
   .hero-date { font-weight: 600; }
-  .hero-actions { margin-top: calc(var(--u) * 38); gap: calc(var(--u) * 14) calc(var(--u) * 20); }
-  .btn-hero { height: calc(var(--u) * 62); padding: 0 calc(var(--u) * 51); font-size: calc(var(--u) * 21); }
-  .hero-price { font-size: calc(var(--u) * 15); }
+  .hero-actions { margin-top: calc(var(--u) * 36); display: block; }
+  .btn-hero { width: calc(var(--u) * 232); height: calc(var(--u) * 84); padding: 0; font-size: calc(var(--u) * 25); font-weight: 600; border-radius: calc(var(--u) * 4); }
+  .hero-price { margin-top: calc(var(--u) * 19); font-size: calc(var(--u) * 20.8); line-height: 1.45; }
 }
 
 /* ---------- real stadium photos ---------- */
@@ -908,7 +908,16 @@ section[id] { scroll-margin-top: 24px; }
   .hero-bg img {
     top: 0;
     bottom: auto;
-    height: max(calc(var(--u) * 960), 100%);
+    height: max(calc(var(--u) * 960), calc(100% - calc(var(--u) * 90)));
   }
   .header-nav a { color: rgba(255, 255, 255, .96); }
 }
+
+/* hero button + price line (reference) */
+.btn-hero { background: #dbdbdb; color: #0e0c10; border-radius: 4px; justify-content: center; }
+.btn-hero:hover { background: #fff; }
+.hero-actions { display: block; }
+.hero-price { color: #dbdbdb; }
+@media (max-width: 1199px) { .hero-price { margin-top: 16px; font-size: 17px; } }
+.hero-price b { color: #fff; font-weight: 700; }
+.hero-price a { color: #fff; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
