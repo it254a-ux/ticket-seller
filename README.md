@@ -39,14 +39,14 @@ component structure (stats row, hospitality cards, FAQ accordion, trust
 badges, footer columns + faint watermark mark), interactions (photo carousel,
 dark/light toggle, mobile menu).
 
-Adapted for Kakamega:
+Venue details:
 
 - Brand name and logo — Talanta Sports City
-- Venue — **Talanta Sports City Stadium, Kakamega**
-- Map — centred on Kakamega (0.2827, 34.7519); "Flying in" is via Kisumu
+- Venue — **Raila Odinga International Stadium, Ngong Road, Nairobi**
+- Map — Raila Odinga International Stadium, Nairobi; "Flying in" is via Jomo Kenyatta International Airport (NBO)
   International Airport (KIS), ~50 km
 - Email — `info@talantasportscity.com` (placeholder)
-- Footer copyright — © 2026 Talanta Sports City · Kakamega, Kenya
+- Footer copyright — © 2026 Talanta Sports City · Nairobi, Kenya
 
 ## Things to personalise
 
