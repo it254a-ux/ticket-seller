@@ -1,3 +1,12 @@
+/* real page width (without the scrollbar) so the header/hero scale exactly like the reference */
+(function () {
+  var root = document.documentElement;
+  function setVw() { root.style.setProperty('--vw', (root.clientWidth / 100) + 'px'); }
+  setVw();
+  window.addEventListener('resize', setVw);
+  window.addEventListener('load', setVw);
+})();
+
 /* Talanta Sports City — page interactions
    (theme toggle, mobile menu, photo carousel, FAQ chevrons are native, stub-link toast) */
 (() => {
