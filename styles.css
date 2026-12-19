@@ -908,8 +908,7 @@ section[id] { scroll-margin-top: 24px; }
   .hero-bg img {
     top: 0;
     bottom: auto;
-    height: max(calc(var(--u) * 882), calc(100% - calc(var(--u) * 45)));
-    -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - calc(var(--u) * 110)), transparent 100%);
-    mask-image: linear-gradient(to bottom, #000 calc(100% - calc(var(--u) * 110)), transparent 100%);
+    height: max(calc(var(--u) * 960), 100%);
   }
+  .header-nav a { color: rgba(255, 255, 255, .96); }
 }
