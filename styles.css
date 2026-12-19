@@ -915,7 +915,7 @@ section[id] { scroll-margin-top: 24px; }
 
 /* hero button + price line (reference) */
 .btn-hero { background: #dbdbdb; color: #0e0c10; border-radius: 4px; justify-content: center; }
-.btn-hero:hover { background: #fff; }
+.btn-hero:hover, .btn-hero:focus-visible { background: #dbdbdb; }
 .hero-actions { display: block; }
 .hero-price { color: #dbdbdb; }
 @media (max-width: 1199px) { .hero-price { margin-top: 16px; font-size: 17px; } }
