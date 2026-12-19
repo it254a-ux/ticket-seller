@@ -881,11 +881,11 @@ section[id] { scroll-margin-top: 24px; }
   .hero { min-height: 100svh; align-items: flex-start; }
   .hero-inner { padding-top: calc(var(--u) * 227); padding-bottom: calc(var(--u) * 24); }
   .hero-bg::after { background: none; }
-  .hero-crests { gap: calc(var(--u) * 30); margin-bottom: calc(var(--u) * 40); }
+  .hero-crests { gap: calc(var(--u) * 30); margin-bottom: calc(var(--u) * 42); }
   .hero-crests img { width: calc(var(--u) * 126); height: calc(var(--u) * 126); box-shadow: none; }
   .crest-divider { height: calc(var(--u) * 95); }
-  .hero h1 { font-size: calc(var(--u) * 155); letter-spacing: .01em; }
-  .hero-meta { margin-top: calc(var(--u) * 26); font-size: calc(var(--u) * 25.5); line-height: 1.45; }
+  .hero h1 { font-size: calc(var(--u) * 156.4); letter-spacing: .01em; }
+  .hero-meta { margin-top: calc(var(--u) * 22); font-size: calc(var(--u) * 25.5); line-height: 1.45; }
   .hero-date { font-weight: 600; }
   .hero-actions { margin-top: calc(var(--u) * 38); gap: calc(var(--u) * 14) calc(var(--u) * 20); }
   .btn-hero { height: calc(var(--u) * 62); padding: 0 calc(var(--u) * 51); font-size: calc(var(--u) * 21); }
